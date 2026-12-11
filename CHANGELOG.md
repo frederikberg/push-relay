@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-11
+
+### Security
+
+- golang.org/x/net 0.64.0, fixing excessive CPU use on long invalid hostnames in IDNA processing
+  (GO-2026-7051) and on many forwarded trailers (GO-2026-7052).
+
 ## [0.2.0] - 2026-11-14
 
 ### Added
